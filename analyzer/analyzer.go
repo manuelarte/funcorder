@@ -17,7 +17,7 @@ const (
 	FunctionCheckName     = "function"
 )
 
-func NewAnalyzer() *analysis.Analyzer {
+func New() *analysis.Analyzer {
 	f := funcorder{}
 
 	a := &analysis.Analyzer{
