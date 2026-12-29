@@ -79,7 +79,7 @@ func TestAnalyzer(t *testing.T) {
 
 	for _, test := range testCases {
 		t.Run(test.desc, func(t *testing.T) {
-			a := NewAnalyzer()
+			a := New()
 
 			for k, v := range test.options {
 				err := a.Flags.Set(k, v)
